@@ -1,6 +1,11 @@
 param([string]$Game)
 $ErrorActionPreference = 'Stop'
 & "$PSScriptRoot\WeaponSpecs.ps1"
+$info = Get-Content -Raw "$PSScriptRoot\..\mod_info.json" | ConvertFrom-Json
+$version = (Get-Content -Raw "$PSScriptRoot\..\nomads.version" | ConvertFrom-Json).modVersion
+if ($info.version -cne "$($version.major).$($version.minor).$($version.patch)") {
+    throw 'Version checker and mod_info.json disagree'
+}
 $achievements = Import-Csv "$PSScriptRoot\..\data\config\magic_achievements.csv"
 $hooks = Get-ChildItem "$PSScriptRoot\..\src" -Recurse -Filter *.java |
     Select-String '\bunlock\("(nom_[^"]+)"\)' |

@@ -1,11 +1,11 @@
 [CmdletBinding()]
-param()
+param([string]$OutputDirectory = $PSScriptRoot)
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.IO.Compression.FileSystem
 $root = Split-Path $PSScriptRoot -Parent
 & "$root\tests\WeaponSpecs.ps1"
 $version = (Get-Content -Raw "$root\mod_info.json" | ConvertFrom-Json).version
-$path = Join-Path $PSScriptRoot "ss-nom-$version.zip"
+$path = Join-Path $OutputDirectory "ss-nom-$version.zip"
 $files = @('mod_info.json', 'nomads.version', 'jars\TheNomads.jar')
 foreach ($dir in 'data','graphics','sounds','src') {
     $entries = Get-ChildItem "$root\$dir" -Recurse -File |
