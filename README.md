@@ -1,6 +1,8 @@
-# The Nomads
+# The Nomads — Unofficial Fork
 
-The Nomads is a [Starsector](https://fractalsoftworks.com/category/releases/) mod by Trylobot. It adds the Nur system, new ships and weapons, and the wandering Nomad Armada. At the heart of the Armada is the Oasis, a mobile habitat that serves as the Nomads’ home among the stars.
+mordzerat maintains this fork of [Trylobot’s original mod](https://github.com/Trylobot/ss-nom) for [Starsector](https://fractalsoftworks.com/category/releases/) 0.98.5a-RC10. See the [fork notice](NOTICE.md) and [licensing information](LICENSE).
+
+The Nomads adds the Nur system, new ships and weapons, and the wandering Nomad Armada. At the heart of the Armada is the Oasis, a mobile habitat that serves as the Nomads’ home among the stars.
 
 [Project page](http://trylobot.github.io/ss-nom) · [Forum thread](http://fractalsoftworks.com/forum/index.php?topic=162) · [Source code](https://github.com/mordzerat/ss-nom) · [Release notes](RELEASE_NOTES.md)
 

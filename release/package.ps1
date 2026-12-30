@@ -6,7 +6,7 @@ $root = Split-Path $PSScriptRoot -Parent
 & "$root\tests\WeaponSpecs.ps1"
 $version = (Get-Content -Raw "$root\mod_info.json" | ConvertFrom-Json).version
 $path = Join-Path $OutputDirectory "ss-nom-$version.zip"
-$files = @('mod_info.json', 'nomads.version', 'jars\TheNomads.jar')
+$files = @('mod_info.json', 'nomads.version', 'jars\TheNomads.jar', 'README.md', 'RELEASE_NOTES.md', 'NOTICE.md', 'LICENSE')
 foreach ($dir in 'data','graphics','sounds','src') {
     $entries = Get-ChildItem "$root\$dir" -Recurse -File |
         Where-Object { $_.Extension -ne '.class' } |
