@@ -1,6 +1,7 @@
 {
   "masterVersionFile":"https://raw.githubusercontent.com/mordzerat/ss-nom/main/nomads.version",
   "modName":"The Nomads",
+  "directDownloadURL":"https://github.com/mordzerat/ss-nom/releases/latest",
   "modThreadId":162,
   "modVersion":
   {
